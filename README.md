@@ -1,7 +1,7 @@
 
 
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Sayantan+Sen!;" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Soumyajit Bhadra!;" />
 </h1>
 <h3 align="center">A passionate software developer from India</h3>
 
@@ -11,9 +11,9 @@
  
  🔭 I’m currently working on **a ecommerce app**
  
- 🌱 I’m currently learning **Docker, GoLang**
+ 🌱 I’m currently learning **Python**
 
-💬 Ask me about **Node.js, React, Javascript... or anything**
+💬 Ask me about **Node.js, React.js, JavaScript... or anything**
 
 ⚡ Fun fact **The Universe's average colour is called 'Cosmic latte'**
 
@@ -33,8 +33,8 @@
 <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=react,bootstrap,html,css,vscode,github,tailwind,git,java" />
-    <img src="https://skillicons.dev/icons?i=nodejs,python,javascript,express,firebase,mongodb,c,nextjs,mysql,flask,flutter,docker" /><br>
+    <img src="https://skillicons.dev/icons?i=react,bootstrap,html,css,vscode,github,tailwind,git," />
+    <img src="https://skillicons.dev/icons?i=nodejs,python,javascript,express,firebase,mongodb,nextjs,mysql," /><br>
 </div>
 
 <br/>
@@ -54,7 +54,7 @@
 
 
 <div align="center">
- <img alt="github-snake" src="https://github.com/Sayantansen123/Sayantansen123/blob/output/github-snake-dark.svg" />
+ <img alt="github-snake" src="https://github.com/SOUMYAJIT06121999/SOUMYAJIT06121999/blob/output/github-snake-dark.svg" />
 </div>
 
 
